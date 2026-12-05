@@ -143,6 +143,7 @@ flowchart LR
 ```
 AR_Science_Lab/
 ├── ar_science_lab.py     # the whole app: tracking, shaders, models, labels
+├── PROJECT_NOTES.md      # in-depth explanation + viva prep (CGIP)
 ├── make_cards.py         # makes the printable marker cards
 ├── card_*.png            # ready-to-print marker cards
 ├── assets/               # planet images, created on first run
