@@ -1,0 +1,4 @@
+opencv-python
+PyOpenGL
+pygame-ce
+numpy
